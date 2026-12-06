@@ -18,6 +18,7 @@ $max_km = (int) ($_GET["max_km"] ?? 0);
 $yakit = trim($_GET["yakit"] ?? "");
 $vites = trim($_GET["vites"] ?? "");
 $il = trim($_GET["il"] ?? "");
+$ilce = trim($_GET["ilce"] ?? "");
 $kosullar = ["i.durum = 'onaylandi'"];
 $parametreler = [];
 if ($marka !== "") {
@@ -71,6 +72,10 @@ if ($il !== "") {
     $kosullar[] = "i.il LIKE :il";
     $parametreler[":il"] = "%" . $il . "%";
 }
+    if ($ilce !== "") {
+    $kosullar[] = "i.ilce = :ilce";
+    $parametreler[":ilce"] = $ilce;
+}
 $where = "";
 
 if (!empty($kosullar)) {
@@ -119,7 +124,7 @@ $ilanlar = $sorgu->fetchAll(PDO::FETCH_ASSOC);
 
 .ilan-karti img {
     width: 100%;
-    height: 250px;
+    height: 200px;
     object-fit: contain;
     background-color: #f1f1f1;
 }
@@ -174,9 +179,29 @@ h1 {
 .filtre-formu button:hover {
     background-color: #12558a;
 }
+    .ilan-karti p {
+    margin-top: 8px;
+    margin-bottom: 8px;
+}
 
+.ilan-karti a {
+    display: block;
+    margin: 12px 15px 0;
+    padding: 12px;
+    background-color: #1769aa;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 7px;
+    font-weight: bold;
+}
+
+.ilan-karti a:hover {
+    background-color: #123b66;
+}
 
 </style>
+<link rel="stylesheet" href="responsive.css">
 
 </head>
 
@@ -270,6 +295,14 @@ h1 {
 
 <div class="ilan-listesi">
 
+    <?php if (empty($ilanlar)): ?>
+
+        <p style="font-size:18px; color:#666;">
+            Aradığınız kriterlere uygun araç ilanı bulunamadı.
+        </p>
+
+    <?php endif; ?>
+
     <?php foreach ($ilanlar as $ilan): ?>
 
         <div class="ilan-karti">
@@ -302,7 +335,7 @@ h1 {
                 <?= number_format($ilan["fiyat"], 0, ",", ".") ?> TL
             </strong>
 
-            <br><br>
+            
 
             <a href="ilan-detay.php?id=<?= (int) $ilan["id"] ?>">
                 İlanı İncele

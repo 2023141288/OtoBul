@@ -93,6 +93,7 @@ $favoriIlanlar = $sorgu->fetchAll(PDO::FETCH_ASSOC);
             margin-left: 15px;
         }
     </style>
+    <link rel="stylesheet" href="responsive.css">
 </head>
 
 <body>
@@ -145,4 +146,4 @@ $favoriIlanlar = $sorgu->fetchAll(PDO::FETCH_ASSOC);
 </div>
 
 </body>
-</html>
+</html>p

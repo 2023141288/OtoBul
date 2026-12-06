@@ -97,10 +97,10 @@ if (!$kullanici) {
             background-color: #123b66;
         }
     </style>
+    <link rel="stylesheet" href="responsive.css">
 </head>
 
-<body>
-
+<body class="hesap-sayfasi">
 <header class="ust-menu">
     <a class="logo" href="panel.php">OtoBul</a>
 </header>

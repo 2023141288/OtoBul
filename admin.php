@@ -137,6 +137,7 @@ foreach ($tumFotograflar as $fotograf) {
             color: #1769aa;
         }
     </style>
+    <link rel="stylesheet" href="responsive.css">
 </head>
 
 <body>
@@ -168,6 +169,10 @@ foreach ($tumFotograflar as $fotograf) {
     <a href="admin.php?durum=reddedildi">
         🔴 Reddedilenler
     </a>
+    
+    <a href="admin-iletisim.php">
+    📩 İletişim Mesajları
+</a>
 
 </div>
 
@@ -328,7 +333,7 @@ foreach ($tumFotograflar as $fotograf) {
                border-radius:5px; cursor:pointer;">
     ✓ Onayla
 </button>
-        </button>
+    
 
         <button type="submit" name="islem" value="reddet"
         onclick="if (!this.form.ret_gerekcesi.value.trim()) {

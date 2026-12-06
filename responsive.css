@@ -1,0 +1,488 @@
+/* Ana sayfa - Mobil ve tablet uyumluluğu */
+
+@media (max-width: 768px) {
+
+    body:has(.karsilama) {
+        background-size: cover;
+        background-position: center;
+    }
+
+    body:has(.karsilama) .ust-menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 12px;
+        gap: 12px;
+    }
+
+    body:has(.karsilama) .ust-menu .logo {
+        width: 100%;
+        text-align: center;
+        box-sizing: border-box;
+    }
+
+    body:has(.karsilama) .ust-menu a.menu-yazisi[href="giris.html"] {
+        margin-left: 0;
+    }
+
+    body:has(.karsilama) .menu-yazisi {
+        font-size: 14px;
+    }
+
+    body:has(.karsilama) .ilan-dugmesi {
+        padding: 10px 14px;
+        font-size: 14px;
+    }
+
+    body:has(.karsilama) main {
+        padding: 20px 4%;
+    }
+
+    .karsilama {
+        padding: 25px 15px;
+        margin: 20px auto;
+        border-radius: 15px;
+    }
+
+    .karsilama h1 {
+        font-size: 26px;
+    }
+
+    .karsilama .slogan {
+        font-size: 16px;
+    }
+
+    .karsilama .secenekler {
+        flex-direction: column;
+        gap: 12px;
+        margin: 20px 0;
+    }
+
+    .karsilama .secenekler a {
+        padding: 18px 12px;
+        font-size: 16px;
+    }
+}
+/* Giriş ve kayıt sayfaları - Mobil uyumluluk */
+
+@media (max-width: 768px) {
+
+    .giris-sayfasi h1,
+    .kayit-sayfasi h1 {
+        margin-top: 40px;
+        font-size: 26px;
+        padding: 0 15px;
+    }
+
+    .giris-sayfasi form,
+    .kayit-sayfasi form {
+        width: 90%;
+        max-width: 380px;
+        box-sizing: border-box;
+        padding: 25px 20px;
+    }
+
+    .giris-sayfasi input,
+    .kayit-sayfasi input {
+        font-size: 16px;
+    }
+
+    .giris-sayfasi button,
+    .kayit-sayfasi button {
+        font-size: 16px;
+    }
+}
+/* Kullanıcı paneli ve hesabım - Mobil uyumluluk */
+
+@media (max-width: 768px) {
+
+    /* Ortak üst menü */
+
+    .panel-sayfasi .ust-menu,
+    .hesap-sayfasi .ust-menu {
+        padding: 12px 15px;
+        gap: 12px;
+    }
+
+    .panel-sayfasi .logo,
+    .hesap-sayfasi .logo {
+        font-size: 20px;
+        padding: 10px 14px;
+    }
+
+    /* Kullanıcı paneli */
+
+    .panel-sayfasi .ust-slogan {
+        display: none;
+    }
+
+    .panel-sayfasi .hesap-menu {
+        padding: 10px 12px;
+        font-size: 14px;
+    }
+
+    .panel-sayfasi .panel-alani {
+        flex-direction: column;
+    }
+
+    .panel-sayfasi .sol-menu {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 15px;
+        text-align: center;
+    }
+
+    .panel-sayfasi .sol-menu h3 {
+        margin-bottom: 10px;
+    }
+
+    .panel-sayfasi .sol-menu a {
+        display: inline-block;
+        padding: 10px;
+        margin: 4px;
+        background-color: #eaf2f8;
+        font-size: 14px;
+    }
+
+    .panel-sayfasi .ana-icerik {
+        padding: 25px 15px;
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+
+    .panel-sayfasi .ana-icerik h2 {
+        font-size: 24px;
+    }
+
+    .panel-sayfasi .secenekler {
+        flex-direction: column;
+        gap: 12px;
+        margin-top: 20px;
+    }
+
+    .panel-sayfasi .secenekler a {
+        padding: 18px;
+    }
+
+    .panel-sayfasi .yapay-zeka {
+        margin: 25px auto;
+        padding: 20px 15px;
+    }
+
+    .panel-sayfasi textarea {
+        font-size: 16px;
+    }
+
+    /* Hesabım sayfası */
+
+    .hesap-sayfasi .hesap-karti {
+        width: 90%;
+        max-width: 490px;
+        box-sizing: border-box;
+        margin: 35px auto;
+        padding: 25px 20px;
+    }
+
+    .hesap-sayfasi .bilgi {
+        overflow-wrap: anywhere;
+    }
+}
+/* Araç listeleme sayfaları - Mobil uyumluluk */
+
+@media (max-width: 768px) {
+
+    /* Ortak ilan listesi düzeni */
+
+    .araclar-sayfasi .ilan-listesi,
+    .favoriler-sayfasi .ilan-listesi,
+    .ilanlarim-sayfasi .ilan-listesi,
+    .vitrin-sayfasi .ilanlar {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 15px;
+    }
+
+    /* Ortak ilan kartı düzeni */
+
+    .araclar-sayfasi .ilan-karti,
+    .favoriler-sayfasi .ilan-karti,
+    .ilanlarim-sayfasi .ilan-karti {
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+
+    .ilan-listesi .ilan-karti img,
+    .vitrin-sayfasi .ilan img {
+        width: 100%;
+        height: 220px;
+        object-fit: contain;
+    }
+
+    .ilan-listesi .ilan-karti h2 {
+        font-size: 20px;
+        margin-right: 15px;
+    }
+
+    /* Ortak sayfa boşlukları */
+
+    .araclar-sayfasi .ilan-listesi,
+    .favoriler-sayfasi .ilan-listesi {
+        padding: 15px;
+    }
+
+    .araclar-sayfasi h1,
+    .favoriler-sayfasi h1 {
+        font-size: 25px;
+        margin: 20px 15px;
+    }
+
+    .ilanlarim-sayfasi main,
+    .vitrin-sayfasi main {
+        padding: 20px 15px;
+        margin: 0 auto;
+    }
+
+    /* Ortak üst menü */
+
+    .favoriler-sayfasi header,
+    .ilanlarim-sayfasi header,
+    .vitrin-sayfasi header {
+        padding: 12px 15px;
+    }
+
+    /* Araç arama ve filtreleme */
+
+    .araclar-sayfasi .filtre-formu {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        margin: 0 15px 10px;
+        padding: 15px;
+        gap: 10px;
+    }
+
+    .filtre-formu input,
+    .filtre-formu select {
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+        font-size: 16px;
+    }
+
+    .filtre-formu button {
+        grid-column: 1 / -1;
+        font-size: 16px;
+    }
+
+    /* İlanlarım işlem butonları */
+
+    .ilanlarim-sayfasi .ilan-bilgileri {
+        padding: 15px;
+    }
+
+    .ilanlarim-sayfasi .ilan-gor {
+        margin-top: 0;
+    }
+
+    .ilanlarim-sayfasi .ilan-islemleri {
+        gap: 10px;
+    }
+}
+
+/* Küçük telefon ekranları */
+
+@media (max-width: 480px) {
+
+    .araclar-sayfasi .filtre-formu {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+/* İlan ekleme ve düzenleme - Mobil uyumluluk */
+
+@media (max-width: 768px) {
+
+    /* Ortak sayfa düzeni */
+
+    body:has(form[action="ilan-kaydet.php"]) main,
+    body:has(form[action="ilan-guncelle.php"]) main {
+        width: auto;
+        margin: 20px 12px;
+        padding: 15px;
+        box-sizing: border-box;
+    }
+
+    /* Ortak üst menü */
+
+    body:has(form[action="ilan-kaydet.php"]) header,
+    body:has(form[action="ilan-guncelle.php"]) header {
+        padding: 12px 15px;
+    }
+
+    /* İlan düzenleme formu */
+
+    form[action="ilan-guncelle.php"] {
+        padding: 15px;
+    }
+
+    /* Ortak form alanları */
+
+    form[action="ilan-kaydet.php"] input,
+    form[action="ilan-kaydet.php"] select,
+    form[action="ilan-kaydet.php"] textarea,
+    form[action="ilan-guncelle.php"] input,
+    form[action="ilan-guncelle.php"] select,
+    form[action="ilan-guncelle.php"] textarea {
+        width: 100%;
+        min-width: 0;
+        font-size: 16px;
+        box-sizing: border-box;
+    }
+
+    /* Ortak gönderme butonları */
+
+    form[action="ilan-kaydet.php"] button,
+    form[action="ilan-guncelle.php"] button {
+        width: 100%;
+        font-size: 16px;
+        box-sizing: border-box;
+    }
+
+    /* Fotoğraf ön izleme alanı */
+
+    #fotograf-onizleme {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    #fotograf-onizleme .fotograf-secim {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    #fotograf-onizleme .fotograf-secim img {
+        width: 100%;
+        height: 100px;
+        object-fit: cover;
+    }
+}
+/* İlan detay sayfası - Mobil uyumluluk */
+
+@media (max-width: 768px) {
+
+    body:has(.ilan-baslik) header {
+        padding: 12px 15px;
+    }
+
+    body:has(.ilan-baslik) main {
+        margin: 20px auto;
+        padding: 0 15px;
+    }
+
+    .ilan-baslik {
+        font-size: 24px;
+        overflow-wrap: anywhere;
+    }
+
+    body:has(.ilan-baslik) .fiyat {
+        font-size: 23px;
+    }
+
+    /* Araç fotoğrafları */
+
+    body:has(.ilan-baslik) .fotograflar {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 12px;
+    }
+
+    body:has(.ilan-baslik) .fotograflar img {
+        width: 100%;
+        height: auto;
+        max-height: 350px;
+        object-fit: contain;
+        cursor: default;
+    }
+
+    body:has(.ilan-baslik) .fotograflar img:hover {
+        transform: none;
+    }
+
+    /* Araç bilgileri */
+
+    body:has(.ilan-baslik) .ilan-bilgileri {
+        padding: 18px;
+        overflow-wrap: anywhere;
+    }
+
+    /* Favori ve mesaj işlemleri */
+
+    body:has(.ilan-baslik) form {
+        margin-top: 12px;
+    }
+
+    body:has(.ilan-baslik) textarea {
+        width: 100%;
+        padding: 12px;
+        font-size: 16px;
+        box-sizing: border-box;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+    }
+
+    body:has(.ilan-baslik) button {
+        width: 100%;
+        padding: 12px;
+        margin-top: 8px;
+        background-color: #1769aa;
+        color: white;
+        border: none;
+        border-radius: 7px;
+        font-size: 16px;
+        cursor: pointer;
+    }
+}
+/* Mesajlaşma sayfaları - Mobil uyumluluk */
+
+@media (max-width: 768px) {
+
+    /* Ortak üst menü */
+
+    body:has(header a[href="panel.php"]):has(.mesaj-karti) header,
+    body:has(form[action="mesaj-cevap.php"]) header {
+        padding: 15px;
+    }
+
+    /* Mesaj kartları */
+
+    .mesaj-karti {
+        padding: 15px;
+        overflow-wrap: anywhere;
+    }
+
+    .mesaj-karti button {
+        width: 100%;
+        font-size: 16px;
+    }
+
+    /* Konuşma ekranı */
+
+    body:has(form[action="mesaj-cevap.php"]) main {
+        margin: 15px auto;
+        padding: 12px;
+    }
+
+    .benim-mesajim {
+        margin-left: 20px;
+    }
+
+    .diger-mesaj {
+        margin-right: 20px;
+    }
+
+    /* Mesaj yazma alanı */
+
+    form[action="mesaj-cevap.php"] textarea {
+        font-size: 16px;
+    }
+
+    form[action="mesaj-cevap.php"] button {
+        width: 100%;
+        font-size: 16px;
+    }
+}

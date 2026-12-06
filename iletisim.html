@@ -116,7 +116,27 @@
     .iletisim-formu button:hover {
       background-color: #123b66;
     }
+      @media (max-width: 768px) {
+    .ust-menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 12px;
+        gap: 12px;
+    }
+
+    .ust-menu .logo {
+        width: 100%;
+        text-align: center;
+        box-sizing: border-box;
+    }
+
+    .menu-yazisi {
+        font-size: 14px;
+        white-space: nowrap;
+    }
+}
   </style>
+  <link rel="stylesheet" href="responsive.css">
 </head>
 
 <body>
@@ -145,7 +165,7 @@
 
     <h2>Bize Ulaşın</h2>
 
-    <form class="iletisim-formu">
+    <form class="iletisim-formu" action="iletisim-gonder.php" method="POST">
 
       <label for="ad">Ad Soyad</label>
       <input type="text" id="ad" name="ad" required>
@@ -177,15 +197,15 @@
 
   </main>
 <script>
-  const form = document.querySelector(".iletisim-formu");
+  const parametreler = new URLSearchParams(window.location.search);
 
-  form.addEventListener("submit", function(event) {
-    event.preventDefault();
-
+  if (parametreler.get("basarili") === "1") {
     document.getElementById("basari-mesaji").style.display = "block";
+  }
 
-    form.reset();
-  });
+  else if (parametreler.get("hata") === "1") {
+    alert("Lütfen bilgilerinizi kontrol edin.");
+  }
 </script>
 </body>
 </html>

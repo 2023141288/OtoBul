@@ -310,7 +310,7 @@ if (!isset($_SESSION["kullanici_id"])) {
 
 <div id="fotograf-onizleme"></div>
 
-<button type="submit">İlanı Yayınla</button>        </form>
+<button type="submit" id="ilanButonu">İlanı Yayınla</button>        </form>
     </main>
 
     <script>
@@ -493,6 +493,20 @@ fetch("il_ilce.json")
     .catch(hata => console.error("İl ve ilçeler yüklenemedi:", hata));
 </script>
        
-    
+        <script>
+const ilanFormu = document.querySelector('form[action="ilan-kaydet.php"]');
+const ilanButonu = document.getElementById("ilanButonu");
+
+ilanFormu.addEventListener("submit", function () {
+
+    if (!ilanFormu.checkValidity()) {
+        return;
+    }
+
+    ilanButonu.disabled = true;
+    ilanButonu.innerText = "İlan Gönderiliyor...";
+
+});
+</script>
 </body>
 </html>
